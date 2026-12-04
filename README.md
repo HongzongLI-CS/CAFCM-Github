@@ -1,4 +1,14 @@
+# Collaborative annealing fuzzy c-means (CAFCM)
+
+This MATLAB implementation converts fuzzy memberships into hard cluster assignments by gradually decreasing the fuzziness exponent. Several fuzzy c-means modules explore alternative partitions to reduce sensitivity to initialization.
+
+Hongzong Li and Jun Wang, *From Soft Clustering to Hard Clustering: A Collaborative Annealing Fuzzy c-Means Algorithm*, IEEE Transactions on Fuzzy Systems 32(3) (2024), 1181–1194. [Paper and DOI](https://doi.org/10.1109/TFUZZ.2023.3319663) · [CityUHK abstract](https://scholars.cityu.edu.hk/en/publications/from-soft-clustering-to-hard-clustering-a-collaborative-annealing/)
+
 ### Quick Start
+
+The demo uses MATLAB with the Statistics and Machine Learning Toolbox.
+
+From the repository directory, run `run('demo.m')` in MATLAB. The default example clusters the red wine quality data using the polynomial schedule (`schedule=2`), and appends the objective, runtime and labels to `example_1_cafcm.txt`.
 
 ```matlab
 [resulting_label,obj_value,time_cost]=cafcm(X,n,m,p,schedule,M,N);
@@ -6,7 +16,7 @@
 [resulting_label,obj_value,time_cost]=cafcm(X,n,m,p);
 ```
 
-where $X$ is a dataset, $n$ is the number of samples, $m$ is the number of features, $p$ is the number of clusters, $schedule=1$ is using polynomial cooling schedule, $schedule=2$ is using exponential cooling schedule, $M$ is the termination criteria, and $N$ is the population size.
+where $X$ is a dataset, $n$ is the number of samples, $m$ is the number of features, $p$ is the number of clusters, $schedule=1$ uses the exponential cooling schedule, $schedule=2$ uses the polynomial cooling schedule, $M$ is the termination criteria, and $N$ is the population size.
 
 
 
