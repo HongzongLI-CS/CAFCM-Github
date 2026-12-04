@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: software
+title: "CAFCM: Collaborative annealing fuzzy c-means"
+message: "If you use this implementation, please cite the research article below."
+authors:
+  - family-names: Li
+    given-names: Hongzong
+    orcid: "https://orcid.org/0000-0002-5774-7557"
+repository-code: "https://github.com/HongzongLI-CS/CAFCM-Github"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Li
+      given-names: Hongzong
+      orcid: "https://orcid.org/0000-0002-5774-7557"
+    - family-names: Wang
+      given-names: Jun
+      orcid: "https://orcid.org/0000-0002-1305-5735"
+  title: "From Soft Clustering to Hard Clustering: A Collaborative Annealing Fuzzy c-Means Algorithm"
+  journal: "IEEE Transactions on Fuzzy Systems"
+  year: 2024
+  month: 3
+  volume: 32
+  issue: 3
+  start: 1181
+  end: 1194
+  doi: "10.1109/TFUZZ.2023.3319663"
